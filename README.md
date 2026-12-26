@@ -3,7 +3,13 @@
 > Small AI experiment, released into the public domain (Unlicense). Made by one person working with AI assistants. Anyone may reuse, fork or adapt it. No guarantee of usability, correctness, stability or maintenance. Archived: not accepting changes.
 > **Status: Sketch, untested**, the interview and its rules are written out in full; nobody has been through the interview yet, and none of the mail setups was tried.
 
-How much should an AI assistant be allowed to do for you? This is a ten-step interview that ends in a **privacy mandate**: a few plain sentences saying what an AI may do in each part of your life. The AI then gives the most help the mandate allows, and never more.
+> **Read this first.** I wanted to read more before sharing this, so that nobody gets misled. That reading isn't done, and nobody has tried the interview. Treat it as an idea to question, not advice to follow.
+>
+> Passing the closing check doesn't prove that a choice is really yours, or a good one. Whatever swayed the choice can sway how you look back on it, and the AI asking the questions can do the swaying.
+>
+> If you try it, start with something small that you can undo. Leave out money, IDs, health and other people's data. Don't let an AI treat the result as permission.
+
+How much should an AI assistant be allowed to do for you? This is a ten-step interview that ends in a **privacy mandate**: a few plain sentences saying what an AI may do in each part of your life. The idea is that an AI would then give the most help the mandate allows, and never more.
 
 There is no code here. It is four short texts to argue with, borrow from, or paste into a chat.
 
@@ -16,7 +22,7 @@ There is no code here. It is four short texts to argue with, borrow from, or pas
 
 ## Try it
 
-Give an AI chat `interview.md` and `theory.md`, and say: "Interview me, one question at a time, following these steps. Never ask me for a number, password or code." It should take 25 to 35 minutes. What you answer goes to the company that runs that AI, so skip whatever you wouldn't tell it: skipping grants nothing, and that is one of the rules.
+Give an AI chat `interview.md` and `theory.md`, and say: "Interview me, one question at a time, following these steps and the note at the top. Never ask me for a number, password or code." It should take 25 to 35 minutes. What you answer goes to the company that runs that AI, so skip whatever you wouldn't tell it: skipping grants nothing, and that is one of the rules.
 
 ## The ideas in one minute
 

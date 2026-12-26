@@ -1,6 +1,12 @@
 # The interview
 
-Ten steps, about 25 to 35 minutes, one question at a time, answerable in short sentences, in whatever language they think in. The interviewer never asks for a number, password, code or ID number: it asks only which kinds of accounts exist and how they connect.
+> **Read this first.** I wanted to read more before sharing this, so that nobody gets misled. That reading isn't done, and nobody has tried the interview. Treat it as an idea to question, not advice to follow.
+>
+> Passing the closing check doesn't prove that a choice is really yours, or a good one. Whatever swayed the choice can sway how you look back on it, and the AI asking the questions can do the swaying.
+>
+> If you try it, start with something small that you can undo. Leave out money, IDs, health and other people's data. Don't let an AI treat the result as permission.
+
+Ten steps, about 25 to 35 minutes, one question at a time, answerable in short sentences, in whatever language they think in. The interviewer never asks for a number, password, code or ID number: it asks only which kinds of accounts exist and how they connect. On a first try, follow the note above: skip steps 4 and 6, and any other question about money, IDs, health or other people.
 
 1. **Opening and ground rules.** Say what the interview is for, that any question can be skipped and that skipping grants nothing, what will be kept (the service map and the mandate) and what will not (no numbers, no passwords, no stories about past harm).
 2. **Identity roots.** Which mobile networks and how many numbers; whether each is registered in the person's own name; whether a phone is shared. Then the primary email and what it recovers.
@@ -15,7 +21,7 @@ Ten steps, about 25 to 35 minutes, one question at a time, answerable in short s
 
 ## Closing check: is the mandate really theirs?
 
-**Untested, and the part that most needs a second reader.** After the read-back, the interviewer asks three questions. The check says whose the decision is, not whether it is a good one. One question is not enough, because someone cleverly talked into a choice would also call it their own.
+**Untested, and the part that most needs a second reader.** After the read-back, the interviewer asks three questions. The check asks whose the decision is, not whether it is a good one, and passing it proves neither. One question is not enough, because someone cleverly talked into a choice would also call it their own.
 
 1. **Who advised you?** Do you know what has been advising you, and was it honest about what it is? The interviewer says plainly that it is an AI.
 2. **Could you have said no?** Was every recommendation one you could refuse, with nothing held against you?
